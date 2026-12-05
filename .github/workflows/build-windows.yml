@@ -23,8 +23,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          tagName: v1.1.1
-          releaseName: "Alif Edu Manager v1.1.1"
+          tagName: v1.1.2
+          releaseName: "Alif Edu Manager v1.1.2"
           releaseBody: "Windows installer (NSIS) for Alif Edu Manager — opens app.alifedumanager.com login."
           releaseDraft: false
           prerelease: false
